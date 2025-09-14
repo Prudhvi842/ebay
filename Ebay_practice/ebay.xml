@@ -1,0 +1,19 @@
+<suite name="ebay_test">
+<parameters>
+<parameter name="browser" value = "Chrome"></parameter> 
+</parameters>
+	<groups>
+		<run>
+			<include name="g1" />
+		</run>
+	</groups>
+	<test name="Search_tests">
+		<classes>
+			<class name="All_tests.Ebay_test" />
+			<class name="All_tests.Ebay_advance_search">
+				<include method="hover" />
+				<exclude method="Advance_search_Test" />
+			</class>
+		</classes>
+	</test>
+</suite>

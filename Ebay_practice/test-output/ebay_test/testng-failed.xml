@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ebay_test]">
+  <test thread-count="5" name="Search_tests(failed)">
+    <classes>
+      <class name="All_tests.Ebay_advance_search">
+        <methods>
+          <include name="close_Browser"/>
+          <include name="Open_Browser"/>
+          <include name="hover"/>
+        </methods>
+      </class> <!-- All_tests.Ebay_advance_search -->
+    </classes>
+  </test> <!-- Search_tests(failed) -->
+</suite> <!-- Failed suite [ebay_test] -->
